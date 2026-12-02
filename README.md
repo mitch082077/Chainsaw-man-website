@@ -40,3 +40,18 @@ It includes information and details about Season 1 of the series, the characters
 
 ## Live Site
 The live site can be accessed at [Chainsaw Man Website](https://mitch082077.github.io/film-promo-website/)
+
+## Credits 
+
+* **[Chainsaw Man Reze Arc Movie Poster](https://4kwallpapers.com/anime/chainsaw-man-the-23013.html)** 
+* **[Denji Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Denji/Image_Gallery)**
+* **[Aki Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Aki_Hayakawa/Image_Gallery)**
+* **[Bomb Devil Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Reze/Image_Gallery)**
+* **[Chainsaw Devil Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Denji/Image_Gallery)**
+* **[Makima Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Makima/Image_Gallery)**
+* **[Power Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Power/Image_Gallery)**
+* **[Reze Chainsaw Man png](https://chainsaw-man.fandom.com/wiki/Reze/Image_Gallery)**
+
+## Disclaimer
+This is an unofficial, non-commercial fan website created for educational and portfolio purposes. It is not affiliated with or endorsed by the creators or rights holders of Chainsaw Man.
+All rights to Chainsaw Man and its associated characters, artwork, logos, and promotional materials belong to their respective owners.
